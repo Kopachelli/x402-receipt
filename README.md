@@ -1,5 +1,7 @@
 # x402-receipt
 
+[![npm](https://img.shields.io/npm/v/x402-receipt)](https://www.npmjs.com/package/x402-receipt) [![minzip](https://img.shields.io/bundlephobia/minzip/x402-receipt)](https://bundlephobia.com/package/x402-receipt) [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](https://www.npmjs.com/package/x402-receipt?activeTab=dependencies)
+
 Verify x402 payment artifacts before you trust them. Decode `PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE` headers, cross-check scheme, network, amount, and payTo; validate EIP-3009 authorization fields; sanity-check facilitator settlement responses. Zero dependencies, edge-safe.
 
 Built by someone who runs a paid x402 API fleet — this is the check we wish every client ran before treating a `200` as "paid".
@@ -55,3 +57,10 @@ isEvmAddress / isSolanaAddress / isCaip2 / isValidAddressFor
 ```sh
 npm install x402-receipt
 ```
+
+## Related packages
+
+- [httpsig-js](https://github.com/Kopachelli/httpsig-js) — HTTP message signatures
+- [effect-ledger](https://github.com/Kopachelli/effect-ledger) — exactly-once execution
+
+All by the same author; zero dependencies, MIT.
